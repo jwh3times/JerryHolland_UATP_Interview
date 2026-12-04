@@ -40,11 +40,13 @@ Now that you have the necessary prerequisites, let's get the project up and runn
     docker-compose up
     ```
 
-    By running these commands, Docker will start the application and the SQL Server database in separate containers. You can then access the API at `https://localhost:5001`.
+    By running these commands, Docker will start the application and the SQL Server database in separate containers. You can then access the API at `https://localhost:42601` (HTTP: `http://localhost:42600`).
+
+    **Ports:** the containers still listen on 5000/5001 inside; Compose publishes them on host ports 42600/42601, from this repo's local block 42600–42699 (the machine-wide map is `C:\dev\PORTS.md`). SQL Server stays on 1433. Take any new host port from the same block.
 
 ## API Documentation
 
-We have comprehensive API documentation available via Swagger UI. This intuitive interface makes it easy to explore and test the different endpoints. To access the Swagger UI, simply navigate to `https://localhost:5001` in your browser.
+We have comprehensive API documentation available via Swagger UI. This intuitive interface makes it easy to explore and test the different endpoints. To access the Swagger UI, simply navigate to `https://localhost:42601` in your browser.
 
 ### User Authorization Module
 
